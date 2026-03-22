@@ -1,0 +1,12 @@
+Brain Tumor Detection Using Eye Movement ML Project
+
+Run project using:
+brain_tumor_gui.py
+
+Features:
+- Webcam eye detection
+- Random Forest algorithm
+- Dataset training
+- Prediction output
+
+Press Q to stop webcam.
